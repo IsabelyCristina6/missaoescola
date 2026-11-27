@@ -1,0 +1,86 @@
+:root {
+    --cor-fundo: #020814;       /* Fundo azul-marinho bem escuro */
+    --cor-secundaria: #061c3d;  /* Azul profundo para o fundo dos botões */
+    --cor-destaque: #00b4d8;    /* Azul ciano brilhante para bordas e efeitos */
+    --cor-texto: #ffffff;       /* Texto em branco para leitura perfeita */
+}
+
+body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: "Inter", sans-serif;
+    margin: 0;
+}
+
+.caixa-principal {
+    /* Degradê que começa azul vibrante no topo e fica transparente embaixo */
+    background: linear-gradient(to bottom, #0077b6 0%, rgba(0, 119, 182, 0.4) 70%, rgba(2, 8, 20, 0) 100%);
+    
+    /* Borda fina em azul ciano sutil */
+    border: 1px solid rgba(0, 180, 216, 0.3);
+    
+    border-radius: 24px;
+    width: 90%;
+    max-width: 600px;
+    text-align: center;
+    padding: 35px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.7), 0 0 20px rgba(0, 180, 216, 0.08);
+}
+
+.caixa-perguntas {
+    margin-bottom: 25px;
+    line-height: 1.6em;
+    font-size: 17px;
+}
+
+.caixa-alternativas {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+h1 {
+    color: #ffffff;
+    margin-top: 0;
+    font-size: 28px;
+    font-family: "Chakra Petch", sans-serif;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+button {
+    background-color: var(--cor-secundaria);
+    color: #ffffff;             
+    border: 2px solid var(--cor-destaque); 
+    border-radius: 50px;        
+    padding: 14px 28px;
+    transition: all 0.3s ease;
+    margin: 4px 0;
+    font-family: "Chakra Petch", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: var(--cor-destaque); 
+    color: #020814;                        
+    transform: translateY(-3px);           
+    box-shadow: 0 5px 15px rgba(0, 180, 216, 0.6); 
+}
+
+.texto-resultado {
+    line-height: 1.6em;
+    font-size: 17px;
+    color: #caf0f8; /* Azul bem clarinho para destacar o texto final */
+}
+
+.texto-resultado b {
+    font-family: "Chakra Petch", sans-serif;
+    font-weight: 700;
+    color: #90e0ef;
+    line-height: 1.5em;
+}
